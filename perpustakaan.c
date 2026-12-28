@@ -11,8 +11,9 @@ int hargaBuku[10];
 int jumlahBuku = 0;
 
 void tambahBuku(){
-    if(jumlahBuku < 10){
-        printf("Penyimpanan penuh!!");
+    if(jumlahBuku >= 10){
+        printf("Penyimpanan penuh!!\n");
+        return;
     }
     printf("Masukan nama buku: ");
     fgets(namaBuku[jumlahBuku], sizeof(namaBuku[jumlahBuku]), stdin);
