@@ -95,6 +95,13 @@ int main(){
             case 2:
                 TampilkanBuku();
                 break;
+
+            case 9:
+                exit(0);
+                break;
+            default:
+                printf("menu tidak valid\n");
+                break;
         }
     }
     
